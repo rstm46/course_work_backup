@@ -1,0 +1,6 @@
+.gigaide/
+.idea/
+.venv/
+*.iml
+
+
